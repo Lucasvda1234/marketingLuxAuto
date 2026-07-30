@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diagnóstico gratuito da sua oficina | Lux Auto</title>
+<meta name="description" content="Responda 7 perguntas e descubra em 2 minutos onde sua oficina perde dinheiro. Diagnóstico gratuito de gestão, feito pra oficina mecânica. Lux Auto.">
+<style>
+:root{
+  --preto:#0B0B0F;
+  --preto2:#141416;
+  --amarelo:#FFBA00;
+  --verde:#00C853;
+  --cinza-bg:#F5F5F7;
+  --cinza-borda:#E4E5E9;
+  --cinza-texto:#6E6E74;
+  --sombra:0 10px 40px rgba(0,0,0,.10);
+  --raio:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter','Segoe UI',system-ui,-apple-system,Arial,sans-serif;color:var(--preto2);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* ===== Reutilizáveis ===== */
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--verde);color:#fff;font-weight:700;padding:10px 20px;border-radius:999px;font-size:.92rem;letter-spacing:.2px}
+.tag{color:var(--verde);font-weight:800;letter-spacing:.4px;text-transform:none;font-size:.95rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 32px;border-radius:999px;font-weight:800;border:none;cursor:pointer;font-size:1rem;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.btn-amarelo{background:var(--amarelo);color:var(--preto2)}
+.btn-amarelo:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,186,0,.35)}
+.btn-full{width:100%}
+.destaque{color:var(--amarelo)}
+
+/* ===== Hero (fundo preto no padrão do site) ===== */
+.hero{background:var(--preto);color:#fff;padding:80px 0 100px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,4.4vw,3.4rem);font-weight:900;line-height:1.08;margin:22px 0 20px;letter-spacing:-.5px}
+.hero p.lead{color:#c9cbd1;font-size:1.05rem;max-width:540px;margin-bottom:30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero-nota{color:#8b8f97;font-size:.85rem}
+.hero-provas{margin-top:44px;display:grid;grid-template-columns:repeat(3,auto);gap:36px;justify-content:start}
+.hero-provas b{display:block;font-size:1.55rem;font-weight:900;color:#fff}
+.hero-provas span{color:#8b8f97;font-size:.85rem}
+
+/* Card visual do lado direito do hero */
+.hero-card{background:#1a1a20;border:1px solid #2a2a33;border-radius:26px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.hero-card h3{color:#fff;font-size:1.1rem;margin-bottom:10px}
+.hero-card p{color:#a4a7ae;font-size:.92rem;margin-bottom:18px}
+.hero-card ul{list-style:none;margin-top:14px}
+.hero-card li{padding:10px 0;border-top:1px solid #2a2a33;color:#d5d7dc;font-size:.95rem;display:flex;gap:10px;align-items:center}
+.hero-card li:first-child{border-top:0}
+.hero-card .ok{color:var(--verde);font-weight:900}
+
+/* ===== Sec padrão clara ===== */
+.sec{padding:80px 0}
+.sec-cinza{background:var(--cinza-bg)}
+.sec-head{text-align:center;max-width:760px;margin:0 auto 46px}
+.sec-head h2{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:900;letter-spacing:-.4px;margin:14px 0 12px;color:var(--preto2)}
+.sec-head p{color:var(--cinza-texto);font-size:1.05rem}
+
+/* ===== Passos (padrão do site) ===== */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.passo{background:#fff;border:1px solid var(--cinza-borda);border-radius:var(--raio);padding:28px}
+.passo .num{color:var(--verde);font-weight:800;font-size:.85rem;margin-bottom:6px}
+.passo h3{font-size:1.1rem;font-weight:800;margin-bottom:8px}
+.passo p{color:var(--cinza-texto);font-size:.95rem}
+
+/* ===== Diagnóstico (embed NiceUP) ===== */
+.diag-wrap{max-width:900px;margin:0 auto;background:#fff;border-radius:var(--raio);box-shadow:var(--sombra);overflow:hidden;border:1px solid var(--cinza-borda)}
+.diag-wrap iframe{width:100%;height:820px;border:0;display:block;background:#fff}
+.diag-nota{text-align:center;color:var(--cinza-texto);font-size:.9rem;margin-top:14px}
+
+/* ===== Cards dores → soluções ===== */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--cinza-borda);border-radius:var(--raio);padding:26px;transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.card .ic{font-size:1.5rem;margin-bottom:10px}
+.card h3{font-size:1.05rem;font-weight:800;margin-bottom:8px}
+.card p{color:var(--cinza-texto);font-size:.94rem}
+
+/* ===== Prova social ===== */
+.prova{background:var(--preto);color:#fff;text-align:center}
+.prova .sec-head h2{color:#fff}
+.prova .sec-head p{color:#a4a7ae}
+.selos{display:flex;justify-content:center;gap:40px;margin-top:36px;flex-wrap:wrap}
+.selo{background:#1a1a20;border:1px solid #2a2a33;border-radius:14px;padding:14px 22px;font-weight:700;color:#e6e7ea;font-size:.92rem}
+
+/* ===== CTA final ===== */
+.cta-final{background:var(--amarelo);text-align:center;padding:80px 0;color:var(--preto2)}
+.cta-final h2{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:900;margin-bottom:14px}
+.cta-final p{max-width:640px;margin:0 auto 26px;color:#3a3a44}
+.btn-preto{background:var(--preto);color:#fff}
+.btn-preto:hover{background:var(--preto2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+
+/* ===== Footer ===== */
+footer{background:#0B0B0F;color:#8b8f97;padding:30px 0;text-align:center;font-size:.88rem}
+
+/* ===== Responsivo ===== */
+@media (max-width:900px){
+  .hero{padding:60px 0 70px}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero-provas{grid-template-columns:repeat(3,1fr);gap:16px}
+  .passos,.cards{grid-template-columns:1fr}
+  .sec{padding:60px 0}
+  .diag-wrap iframe{height:1080px}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="badge">● Diagnóstico gratuito · leva 2 minutos</span>
+        <h1>Descubra em 2 minutos onde sua oficina <span class="destaque">perde dinheiro</span>.</h1>
+        <p class="lead">Um raio-x rápido da gestão da sua oficina — orçamento, financeiro, checklist, estoque e pós-venda. Sem cadastro pra começar. Resultado no fim, feito pra você.</p>
+        <div class="hero-cta">
+          <a href="#diagnostico" class="btn btn-amarelo">Começar o diagnóstico agora →</a>
+          <span class="hero-nota">7 perguntas · sem compromisso</span>
+        </div>
+        <div class="hero-provas">
+          <div><b>+295</b><span>oficinas usam o Lux Auto</span></div>
+          <div><b>2 min</b><span>pra completar</span></div>
+          <div><b>100%</b><span>gratuito</span></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>O que você descobre no diagnóstico</h3>
+        <p>Um retrato honesto da sua oficina hoje — e o que dá pra melhorar essa semana.</p>
+        <ul>
+          <li><span class="ok">✓</span> Se sua oficina está no improviso, organizando ou no controle</li>
+          <li><span class="ok">✓</span> Quais pontos estão custando dinheiro agora</li>
+          <li><span class="ok">✓</span> Onde você já está bem — e pode focar no próximo passo</li>
+          <li><span class="ok">✓</span> Como um sistema resolve os pontos fracos</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 PASSOS ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Como funciona</span>
+      <h2>Do improviso ao controle em 3 passos simples.</h2>
+      <p>Sem cadastro pra começar. O diagnóstico é anônimo — os dados só são pedidos ao final, pra você receber o resultado.</p>
+    </div>
+    <div class="passos">
+      <div class="passo">
+        <div class="num">Passo 1</div>
+        <h3>Responda 7 perguntas</h3>
+        <p>Sobre orçamento, financeiro, estoque, checklist e pós-venda. Direto, sem enrolação.</p>
+      </div>
+      <div class="passo">
+        <div class="num">Passo 2</div>
+        <h3>Receba seu nível</h3>
+        <p>Improviso, Organizando ou No controle. Com nota de 0 a 100 e alertas por área.</p>
+      </div>
+      <div class="passo">
+        <div class="num">Passo 3</div>
+        <h3>Veja o próximo passo</h3>
+        <p>Se quiser, a gente te mostra pelo WhatsApp como resolver os pontos fracos com o Lux Auto — sem compromisso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIAGNÓSTICO (NiceUP embed) ============ -->
+<section class="sec sec-cinza" id="diagnostico">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Comece agora</span>
+      <h2>Diagnóstico gratuito da sua oficina</h2>
+      <p>Responda com sinceridade. Ninguém está te avaliando — o resultado é pra você tomar as rédeas do seu negócio.</p>
+    </div>
+    <div class="diag-wrap">
+      <iframe
+        src="https://niceup.com.br/q/25967c88-fa0d-46d5-9a07-3146c369cabf"
+        title="Diagnóstico gratuito — Lux Auto"
+        loading="lazy"
+        allow="clipboard-write; fullscreen"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <p class="diag-nota">🔒 Suas respostas ficam confidenciais. Você recebe o resultado ao final.</p>
+  </div>
+</section>
+
+<!-- ============ DORES → SOLUÇÕES ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">O que o Lux Auto resolve</span>
+      <h2>Feito pra quem tem a mão na graxa, não pra quem tem MBA.</h2>
+      <p>Um sistema só, pensado do jeito que a oficina trabalha. Cada dor do dia a dia tem uma solução prática.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="ic">📋</div><h3>Fim do bloquinho</h3><p>O.S. e orçamento digitais, com histórico por placa. Cadê aquele orçamento de semana passada? No sistema, não na memória.</p></div>
+      <div class="card"><div class="ic">💰</div><h3>Você enxerga o lucro</h3><p>Financeiro integrado à O.S., fluxo de caixa e DRE simples. Desconto sem saber a margem é doação — pare de dar.</p></div>
+      <div class="card"><div class="ic">⚡</div><h3>Orçamento em minutos</h3><p>Consulta de placa por API preenche o veículo. Envie e receba aprovação pelo WhatsApp antes do concorrente responder.</p></div>
+      <div class="card"><div class="ic">✅</div><h3>Checklist digital (NBR)</h3><p>Entrada e saída com fotos e assinatura do cliente. O carro saiu, o problema voltou? Agora tem prova de tudo.</p></div>
+      <div class="card"><div class="ic">📦</div><h3>Estoque sob controle</h3><p>Entrada por nota, curva ABC e baixa automática pela O.S. Peça que falta atrasa serviço; peça que sobra é dinheiro parado.</p></div>
+      <div class="card"><div class="ic">🔁</div><h3>Cliente que volta</h3><p>Lembretes automáticos de revisão e aniversário via WhatsApp. Recorrência que enche o box sem depender da sua memória.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROVA SOCIAL ============ -->
+<section class="sec prova">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag" style="color:#7cf5a5">Prova social</span>
+      <h2>+295 oficinas já rodam no Lux Auto.</h2>
+      <p>Reconhecida por programas nacionais de inovação e gestão empresarial.</p>
+    </div>
+    <div class="selos">
+      <div class="selo">🏆 Startup-SC</div>
+      <div class="selo">🚀 Capital Empreendedor</div>
+      <div class="selo">💡 Inova Startups</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="cta-final">
+  <div class="wrap">
+    <h2>Pronto pra sair do improviso?</h2>
+    <p>Faça o diagnóstico agora. Se quiser, a gente te mostra os próximos passos pelo WhatsApp — sem compromisso.</p>
+    <a href="#diagnostico" class="btn btn-preto">Começar o diagnóstico gratuito →</a>
+  </div>
+</section>
+
+<footer>
+  © Lux Sistemas · Videira/SC · comercial@luxsistemas.com.br · +55 (49) 9 2000-3363
+</footer>
+
+</body>
+</html>

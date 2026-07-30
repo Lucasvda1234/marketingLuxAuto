@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "0085097d70537dfa",
+    "type": "split",
+    "children": [
+      {
+        "id": "12ce835314633b9d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0535237f147e2314",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f5ef2c9a435f7191",
+    "type": "split",
+    "children": [
+      {
+        "id": "2b58ce9546b49628",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "53ef60d21b5e12e0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "f52c7c5a544a0cf3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "bdb907bc0be85e97",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b9520777e38548d3",
+    "type": "split",
+    "children": [
+      {
+        "id": "73c92649254003c7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b7cd28628f793db8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "7381d6c18e8bddf8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "4b3f56ceca5caee3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "fc9659225fad5985",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "08e9e0b1e56c913b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "0535237f147e2314",
+  "lastOpenFiles": [
+    "00-Identidade-Institucional/01-Identidade-Institucional.md",
+    "00-Identidade-Institucional/CLAUDE.md",
+    "05-ICP/CLAUDE.md",
+    "00-Auditoria-Coerencia.md",
+    "04-JTBD/CLAUDE-JTBD.md",
+    "10-SEO/CLAUDE-SEO.md",
+    "_fontes/~$Workshop - Máquina de Vendas - 2026 04-07-2026.xlsx",
+    "2026-07-24.md",
+    "_assets/CLAUDE.md",
+    "05-ICP/03-MEI-e-Reparadores.md",
+    "10-SEO/02-Diretrizes-On-Page.md",
+    "10-SEO/03-Pautas.md",
+    "10-SEO/01-Palavras-Chave.md",
+    "07-Objecoes/CLAUDE.md",
+    "07-Objecoes/02-Objecoes-Auto-Centers.md",
+    "15-Cases/CLAUDE.md",
+    "10-SEO/CLAUDE.md",
+    "09-Marketing/CLAUDE.md",
+    "09-Marketing/04-Metodo-de-Campanha.md",
+    "09-Marketing/post-2026-07-16-icp1-lucro.png",
+    "09-Marketing/Planejamentos-Semanais/2026-07-27-Posts-Semanais.md",
+    "_assets/logos/logoLuxAuto (1).svg",
+    "_assets/logos/logoLuxAutoBranco (1).svg",
+    "_assets/logos/logoLuxAutoPreto (1).svg",
+    "_assets/logos/Ativo 3.svg",
+    "_assets/logos/1.png",
+    "_assets/logos/1.jpg",
+    "_assets/logos/3.png",
+    "08-Copywriting/04-Provas-e-Razoes-para-Acreditar.md",
+    "08-Copywriting/03-CTAs.md",
+    "08-Copywriting/02-Headlines-por-ICP.md",
+    "08-Copywriting/01-Formulas-de-Copy.md",
+    "08-Copywriting/CLAUDE.md",
+    "11-IA/CLAUDE-IA.md",
+    "04-JTBD/07-Pos-Venda-e-Fidelizacao.md",
+    "Sem título.canvas",
+    "Sem título 2.canvas",
+    "Sem título 1.canvas"
+  ]
+}
