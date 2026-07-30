@@ -19,6 +19,7 @@ Métodos de marketing da Lux Auto — derivados dos livros de `../12-Livros/` e 
 
 | Arquivo | Método | Base |
 |---|---|---|
+| `00-Plano-de-Marketing-H2-2026.md` | Plano executivo do semestre (30/60/90, metas, dependências) | Auditoria + todos os métodos abaixo |
 | `01-Funil-Maquina-de-Vendas.md` | As 5 etapas do funil oficial, atividades e indicadores por ICP | Workshop 2026, Receita Previsível |
 | `02-Metodo-de-Conteudo.md` | 4 pilares de conteúdo, processo semanal de 5 passos, boas práticas | Godin, Holmes, Berger, StoryBrand |
 | `03-Calendario-Editorial.md` | Semana-padrão por canal e rotação de ICPs | Método de conteúdo |
@@ -36,6 +37,7 @@ Todo material de marketing responde, nesta ordem: **para qual ICP? qual dor? qua
 
 Relacionados: `../06-Dores/` (pautas), `../08-Copywriting/` (execução), `../14-Prompts/` (produção com IA), `../10-SEO/` (busca orgânica).
 
+[[00-Plano-de-Marketing-H2-2026]]
 [[01-Funil-Maquina-de-Vendas]]
 [[02-Metodo-de-Conteudo]]
 [[03-Calendario-Editorial]]
