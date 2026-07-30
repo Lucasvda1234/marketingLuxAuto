@@ -1,0 +1,28 @@
+{
+  "brand_kit_id": "kAF2CvJ2XU0",
+  "brand_kit_reliable_for_color": false,
+  "lux_auto_folder_id": "FAHPRfJVmwQ",
+  "brand_template_id": "EAG_nEoXJZQ",
+  "brand_template_title": "@luxauto.sistemas",
+  "brand_template_is_marketing_email": true,
+  "brand_template_do_not_use_as_post_base": true,
+  "brand_template_supports_autofill": false,
+  "palette": {
+    "background_options": ["#FFFFFF", "#141416", "#1E1E22"],
+    "title_on_light_bg": "#141416",
+    "title_on_dark_bg": "#FFFFFF",
+    "accent": "#FFBA00",
+    "secondary_text_on_light_bg": "#6E6E74",
+    "secondary_text_on_dark_bg": "#A6A6AD",
+    "forbidden": ["verde / verde-limao", "qualquer cor fora desta lista", "texto sem contraste (ex.: branco no branco)"]
+  },
+  "logo_assets": {
+    "color": "assets/logoLuxAuto.svg",
+    "black": "assets/logoLuxAutoPreto.svg",
+    "white": "assets/logoLuxAutoBranco.svg",
+    "icon_only": "assets/logoIco.png",
+    "rule": "OBRIGATORIO usar os arquivos oficiais; branca em fundo escuro, preta em fundo claro; nunca digitar/inventar. Para embutir em SVG proprio, rasterizar e inserir como <image> base64; no Canva, fazer upload."
+  },
+  "verified_at": "2026-07-14",
+  "notes": "ATUALIZADO 2026-07-14 apos sessao real. REGRAS-CHAVE (detalhe na secao 0 do SKILL.md): (1) PORTUGUES sempre correto - nunca deixe a IA do Canva escrever/reescrever o texto (ela erra, ex.: 'cliente volte voltar'); escreva/revise o texto e use verbatim a copy do usuario. (2) FUNDO pode ser branco #FFFFFF, preto #141416 ou cinza escuro #1E1E22 - nao precisa ser sempre branco, mas sempre com contraste (titulo preto em fundo claro, branco em fundo escuro; nunca branco no branco). (3) SEM icones sem sentido - so texto + wordmark 'LUX AUTO' quando em duvida. (4) METODO: criar com controle total de texto/cor (Claude Design quando disponivel; em chat comum, montar o design direto em SVG/HTML exato) E tambem no Canva (levar o ativo pro Canva via upload/import com URL publica, ou o usuario sobe manual; nunca publicar conteudo privado em host publico). (5) Brand kit kAF2CvJ2XU0 injeta verde-limao/titulo cinza -> se gerar via IA (fallback), sem brand_kit_id e paleta travada na query. (6) Template EAG_nEoXJZQ e e-mail de marketing p/ contadores - nao usar como base. (7) Identidade real na pasta 'Lux Auto' (FAHPRfJVmwQ); metodo deterministico = copy-design + troca de texto (start-editing-transaction/perform-editing-operations/commit). (8) copy/edicao exigem conector em EDICAO; so-leitura devolve 'No approval received' (permissao nova costuma valer so em sessao nova). (9) Capa Reels = your_story 9:16; estatico/carrossel = instagram_post 4:5."
+}
