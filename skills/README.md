@@ -10,8 +10,9 @@ diretório de skills do app Cowork é apenas um **espelho** deste repositório.
 | `lux-auto-posts` | Post de Instagram com foco em **venda/conversão** (imagem + legenda). Canva (método determinístico) com fallback local (`scripts/generate_post.py`). |
 | `lux-auto-engagement-posts` | Conteúdo de **valor/engajamento** (dicas, carrossel, bastidores, perguntas). Sempre Canva, sem fallback local. |
 | `lux-auto-radar-semanal` | Orquestra o pacote de conteúdo da **semana** (post, carrossel, reel, stories) on-brand. |
+| `lux-auto-suporte-proativo` | **Suporte** a cliente ativo (fluxo pró-ativo + base fiscal). **Mora em `17-Suporte/skills/`**, junto dos documentos que ela usa; o `sync-skills.ps1` espelha e copia os `.md` do setor para o `references/`. Não é skill de conteúdo — não usa Canva nem identidade visual. |
 
-Todas seguem a identidade real: fundo branco/preto/cinza (com contraste), título
+As 3 skills de conteúdo (as que ficam nesta pasta) seguem a identidade real: fundo branco/preto/cinza (com contraste), título
 `#141416`/`#FFFFFF`, destaque amarelo `#FFBA00`, **verde proibido**, logos reais
 em `assets/`, português sempre correto.
 

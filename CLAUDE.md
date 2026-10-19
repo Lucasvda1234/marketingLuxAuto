@@ -45,6 +45,7 @@ Cada pasta tem seu próprio `CLAUDE.md` como índice — o Claude Code o carrega
 | [[CLAUDE-Prompts|14-Prompts/]] | Prompts prontos por tipo de tarefa | Completo |
 | [[CLAUDE-Cases|15-Cases/]] | Casos de sucesso de clientes | Preencher |
 | [[CLAUDE-Templates|16-Templates/]] | Modelos para criar novos documentos | Completo |
+| [[CLAUDE-Suporte|17-Suporte/]] | Atendimento pró-ativo a cliente ativo: fluxo, base fiscal (CFOP/CSOSN/CST/ANP), modelos de WhatsApp e a skill `lux-auto-suporte-proativo` | Em desenvolvimento |
 | [[CLAUDE-Assets|_assets/]] | Logos e imagens da marca | — |
 | [[CLAUDE-Fontes|_fontes/]] | Documentos originais (Workshop, Proposta de Valor etc.) | — |
 
@@ -71,7 +72,7 @@ Navegação rápida pelos CLAUDE-*.md — clique para abrir o índice da pasta.
 
 **Cliente e valor:** [[CLAUDE-ICP|ICP]] · [[CLAUDE-Dores|Dores]] · [[CLAUDE-Objecoes|Objeções]] · [[CLAUDE-JTBD|JTBD]]
 
-**Execução:** [[CLAUDE-Playbooks|Playbooks]] · [[CLAUDE-Marketing|Marketing]] · [[CLAUDE-SEO|SEO]] · [[CLAUDE-Copywriting|Copywriting]] · [[CLAUDE-Prompts|Prompts]]
+**Execução:** [[CLAUDE-Playbooks|Playbooks]] · [[CLAUDE-Suporte|Suporte]] · [[CLAUDE-Marketing|Marketing]] · [[CLAUDE-SEO|SEO]] · [[CLAUDE-Copywriting|Copywriting]] · [[CLAUDE-Prompts|Prompts]]
 
 **Apoio:** [[CLAUDE-Livros|Livros]] · [[CLAUDE-Frameworks|Frameworks]] · [[CLAUDE-Cases|Cases]] · [[CLAUDE-Templates|Templates]] · [[CLAUDE-IA|IA]]
 

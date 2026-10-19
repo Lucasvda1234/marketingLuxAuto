@@ -59,12 +59,36 @@ if (-not $targets) {
     exit 0
 }
 
-$srcSkills = Get-ChildItem -Path (Join-Path $repo 'skills') -Directory -Filter 'lux-auto-*'
+$srcSkills = @(Get-ChildItem -Path (Join-Path $repo 'skills') -Directory -Filter 'lux-auto-*')
+
+# Skills que moram dentro de um setor do vault (ex.: 17-Suporte/skills/lux-auto-*).
+# Os .md numerados do setor (NN-*.md) sao a fonte da verdade e vao para o
+# references/ do espelho; CLAUDE-*.md (indice do Obsidian) nao e copiado.
+$sectorSkills = @()
+foreach ($sector in Get-ChildItem -Path $repo -Directory | Where-Object { $_.Name -match '^\d\d-' }) {
+    $sd = Join-Path $sector.FullName 'skills'
+    if (Test-Path $sd) {
+        foreach ($s in Get-ChildItem -Path $sd -Directory -Filter 'lux-auto-*') {
+            $sectorSkills += [pscustomobject]@{ Skill = $s; Docs = $sector.FullName }
+        }
+    }
+}
+
 foreach ($t in $targets) {
     foreach ($skill in $srcSkills) {
         $dst = Join-Path $t.FullName $skill.Name
         if (Test-Path $dst) { Remove-Item $dst -Recurse -Force }
         Copy-Item $skill.FullName $dst -Recurse -Force
+    }
+    foreach ($ss in $sectorSkills) {
+        $dst = Join-Path $t.FullName $ss.Skill.Name
+        if (Test-Path $dst) { Remove-Item $dst -Recurse -Force }
+        Copy-Item $ss.Skill.FullName $dst -Recurse -Force
+        $refs = Join-Path $dst 'references'
+        New-Item -ItemType Directory -Force $refs | Out-Null
+        Get-ChildItem -Path $ss.Docs -File -Filter '*.md' |
+            Where-Object { $_.Name -match '^\d\d-' } |
+            Copy-Item -Destination $refs -Force
     }
     Log ("Espelhado em: {0}" -f $t.FullName)
 }
