@@ -46,6 +46,7 @@ Cada pasta tem seu próprio `CLAUDE.md` como índice — o Claude Code o carrega
 | [[CLAUDE-Cases|15-Cases/]] | Casos de sucesso de clientes | Preencher |
 | [[CLAUDE-Templates|16-Templates/]] | Modelos para criar novos documentos | Completo |
 | [[CLAUDE-Suporte|17-Suporte/]] | Atendimento pró-ativo a cliente ativo: fluxo, base fiscal (CFOP/CSOSN/CST/ANP), modelos de WhatsApp e a skill `lux-auto-suporte-proativo` | Em desenvolvimento |
+| [[CLAUDE-Concorrentes|18-Concorrentes/]] | Fichas de inteligência competitiva (uso interno): produto, modelo de negócio, go-to-market e impacto para a Lux Auto | Em desenvolvimento |
 | [[CLAUDE-Assets|_assets/]] | Logos e imagens da marca | — |
 | [[CLAUDE-Fontes|_fontes/]] | Documentos originais (Workshop, Proposta de Valor etc.) | — |
 
@@ -74,7 +75,7 @@ Navegação rápida pelos CLAUDE-*.md — clique para abrir o índice da pasta.
 
 **Execução:** [[CLAUDE-Playbooks|Playbooks]] · [[CLAUDE-Suporte|Suporte]] · [[CLAUDE-Marketing|Marketing]] · [[CLAUDE-SEO|SEO]] · [[CLAUDE-Copywriting|Copywriting]] · [[CLAUDE-Prompts|Prompts]]
 
-**Apoio:** [[CLAUDE-Livros|Livros]] · [[CLAUDE-Frameworks|Frameworks]] · [[CLAUDE-Cases|Cases]] · [[CLAUDE-Templates|Templates]] · [[CLAUDE-IA|IA]]
+**Apoio:** [[CLAUDE-Livros|Livros]] · [[CLAUDE-Frameworks|Frameworks]] · [[CLAUDE-Cases|Cases]] · [[CLAUDE-Templates|Templates]] · [[CLAUDE-IA|IA]] · [[CLAUDE-Concorrentes|Concorrentes]]
 
 **Recursos:** [[CLAUDE-Assets|Assets]] · [[CLAUDE-Fontes|Fontes]]
 

@@ -45,6 +45,7 @@ Cada pasta tem seu próprio `AGENTS.md` como índice — o Codex o carrega autom
 | `14-Prompts/` | Prompts prontos por tipo de tarefa | Completo |
 | `15-Cases/` | Casos de sucesso de clientes | Preencher |
 | `16-Templates/` | Modelos para criar novos documentos | Completo |
+| `18-Concorrentes/` | Fichas de inteligência competitiva (uso interno) | Em desenvolvimento |
 | `_assets/` | Logos e imagens da marca | — |
 | `_fontes/` | Documentos originais (Workshop, Proposta de Valor etc.) | — |
 
